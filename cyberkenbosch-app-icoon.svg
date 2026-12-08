@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Cyberkenbosch">
+<rect width="512" height="512" rx="112.64" fill="#0b1220"/>
+<g transform="translate(61.44 61.44) scale(6.08)"><path d="M32 4 56 12v18c0 16-11 26-24 30C19 56 8 46 8 30V12L32 4Z" fill="none" stroke="#22d3ee" stroke-width="3.6" stroke-linejoin="round"/>
+<path d="M32.2 30Q31.5 22 32.2 13M31.3 31Q26 26 21 19M33.1 31Q38 26 43 19M30.7 37Q24 35 18 29M33.8 39Q40 37 46 29" fill="none" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M28.5 54C29.5 44 30.2 36 31 28h2.4C34.2 36 34.8 44 35.5 54Z" fill="#f1f5f9"/>
+<path d="M28.9 47q2.6-2 4.8 0q-2.6 2-4.8 0ZM35.2 39.5q-2.4-1.8-4.2 0q2.4 1.8 4.2 0Z" fill="#0b1220"/>
+<g fill="#22d3ee"><circle cx="32.2" cy="12.5" r="3.8"/><circle cx="21" cy="18.5" r="3.8"/><circle cx="43" cy="18.5" r="3.8"/><circle cx="18" cy="29" r="3.8"/><circle cx="46" cy="29" r="3.8"/></g></g>
+</svg>
