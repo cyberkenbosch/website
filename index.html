@@ -16,12 +16,19 @@
   <meta property="og:site_name" content="cyberkenbosch.nl" />
   <meta property="og:locale" content="nl_NL" />
   <meta property="og:locale:alternate" content="en_GB" />
+  <meta property="og:image" content="https://cyberkenbosch.nl/cyberkenbosch-link-preview-1200x630.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Cyberkenbosch – Network &amp; Security Engineering" />
   <link rel="canonical" href="https://cyberkenbosch.nl/" />
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://cyberkenbosch.nl/cyberkenbosch-link-preview-1200x630.png" />
   <meta name="twitter:title" content="Richard Berkenbosch | Senior Freelance Network & Security Engineer · IT/OT Security" />
   <meta name="twitter:description" content="Senior freelance Network & Security Engineer. Fortinet, Cisco en F5, met ervaring in IT/OT-security." />
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d1424'/%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2330b2ff' stop-opacity='.25'/%3E%3Cstop offset='1' stop-color='%231dd1a1' stop-opacity='.15'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Inter%2Csystem-ui%2Csans-serif' font-weight='700' font-size='13' fill='%2330b2ff'%3ERB%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
   <script type="application/ld+json">
   {
@@ -54,6 +61,7 @@
         "legalName": "Cyberkenbosch B.V.",
         "identifier": {"@type":"PropertyValue","propertyID":"KvK","value":"42092623"},
         "url": "https://cyberkenbosch.nl",
+        "logo": "https://cyberkenbosch.nl/icon-512.png",
         "founder": {"@id": "https://cyberkenbosch.nl/#person"},
         "areaServed": "NL",
         "description": "Freelance network & security engineering voor Fortinet-, Cisco- en F5-omgevingen: implementatie, beheer, troubleshooting en IT/OT-security."
@@ -136,6 +144,10 @@
     .header-inner { height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
 
     .brand { display: flex; align-items: center; gap: 12px; min-width: 0; flex-shrink: 0; }
+    .brand-logo { width: 38px; height: 38px; flex: 0 0 auto; display: block; }
+    .brand:hover { text-decoration: none; }
+    .footer-brand { display: inline-flex; align-items: center; gap: 8px; }
+    .footer-brand .brand-logo { width: 20px; height: 20px; }
     .brand-dot {
       width: 11px; height: 11px; border-radius: 999px;
       background: linear-gradient(135deg, var(--accent), var(--accent-2));
@@ -311,13 +323,13 @@
 
   <header class="header">
     <div class="container header-inner">
-      <div class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
+      <a class="brand" href="#top" aria-label="Cyberkenbosch – naar boven">
+        <svg class="brand-logo" viewBox="0 0 64 64" width="38" height="38" aria-hidden="true" focusable="false"><path d="M32 4 56 12v18c0 16-11 26-24 30C19 56 8 46 8 30V12L32 4Z" fill="none" stroke="#22d3ee" stroke-width="3.6" stroke-linejoin="round"/><path d="M32.2 30Q31.5 22 32.2 13M31.3 31Q26 26 21 19M33.1 31Q38 26 43 19M30.7 37Q24 35 18 29M33.8 39Q40 37 46 29" fill="none" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round"/><path d="M28.5 54C29.5 44 30.2 36 31 28h2.4C34.2 36 34.8 44 35.5 54Z" fill="#f1f5f9"/><path d="M28.9 47q2.6-2 4.8 0q-2.6 2-4.8 0ZM35.2 39.5q-2.4-1.8-4.2 0q2.4 1.8 4.2 0Z" fill="#0b1220"/><g fill="#22d3ee"><circle cx="32.2" cy="12.5" r="3.8"/><circle cx="21" cy="18.5" r="3.8"/><circle cx="43" cy="18.5" r="3.8"/><circle cx="18" cy="29" r="3.8"/><circle cx="46" cy="29" r="3.8"/></g></svg>
         <div class="brand-text">
           <strong data-i18n="brand_name">Richard Berkenbosch</strong>
           <span data-i18n="brand_role"> · Senior Network & Security Engineer</span>
         </div>
-      </div>
+      </a>
 
       <nav aria-label="Hoofdnavigatie" id="mainNav">
         <a href="#diensten"  data-i18n="nav_services"   data-section="diensten">Diensten</a>
@@ -558,7 +570,7 @@
   </main>
 
   <footer>
-    <div>© <span id="year"></span> Cyberkenbosch B.V. · Richard Berkenbosch</div>
+    <div class="footer-brand"><svg class="brand-logo" viewBox="0 0 64 64" width="38" height="38" aria-hidden="true" focusable="false"><path d="M32 4 56 12v18c0 16-11 26-24 30C19 56 8 46 8 30V12L32 4Z" fill="none" stroke="#22d3ee" stroke-width="3.6" stroke-linejoin="round"/><path d="M32.2 30Q31.5 22 32.2 13M31.3 31Q26 26 21 19M33.1 31Q38 26 43 19M30.7 37Q24 35 18 29M33.8 39Q40 37 46 29" fill="none" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round"/><path d="M28.5 54C29.5 44 30.2 36 31 28h2.4C34.2 36 34.8 44 35.5 54Z" fill="#f1f5f9"/><path d="M28.9 47q2.6-2 4.8 0q-2.6 2-4.8 0ZM35.2 39.5q-2.4-1.8-4.2 0q2.4 1.8 4.2 0Z" fill="#0b1220"/><g fill="#22d3ee"><circle cx="32.2" cy="12.5" r="3.8"/><circle cx="21" cy="18.5" r="3.8"/><circle cx="43" cy="18.5" r="3.8"/><circle cx="18" cy="29" r="3.8"/><circle cx="46" cy="29" r="3.8"/></g></svg><span>© <span id="year"></span> Cyberkenbosch B.V. · Richard Berkenbosch</span></div>
     <div data-i18n="footer_kvk">KvK: 42092623</div>
   </footer>
 
